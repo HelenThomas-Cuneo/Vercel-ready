@@ -1,0 +1,15 @@
+{
+  "name": "healing-airwaves-connection-hub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Connection Hub Agent for Healing Airwaves: one payload → AWeber, Substack, Website, GitHub Avatar.",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "node server.js",
+    "test:health": "node -e \"fetch('http://localhost:3000/health').then(r=>r.text()).then(console.log)\""
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
